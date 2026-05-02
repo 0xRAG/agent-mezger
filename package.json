@@ -15,10 +15,12 @@
     "typecheck": "tsc --noEmit",
     "db:generate": "drizzle-kit generate",
     "db:migrate": "tsx --env-file-if-exists=.env src/db/migrate.ts",
-    "db:reset": "tsx --env-file-if-exists=.env src/db/reset.ts && pnpm db:migrate"
+    "db:reset": "tsx --env-file-if-exists=.env src/db/reset.ts && pnpm db:migrate",
+    "seed:import": "tsx --env-file-if-exists=.env src/seed/import.ts"
   },
   "dependencies": {
     "commander": "^12.1.0",
+    "csv-parse": "^5.5.6",
     "drizzle-orm": "^0.36.4",
     "postgres": "^3.4.5"
   },
