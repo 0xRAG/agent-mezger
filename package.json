@@ -19,6 +19,7 @@
     "seed:import": "tsx --env-file-if-exists=.env src/seed/import.ts"
   },
   "dependencies": {
+    "cheerio": "^1.0.0",
     "commander": "^12.1.0",
     "csv-parse": "^5.5.6",
     "drizzle-orm": "^0.36.4",
