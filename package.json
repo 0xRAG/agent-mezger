@@ -23,7 +23,8 @@
     "commander": "^12.1.0",
     "csv-parse": "^5.5.6",
     "drizzle-orm": "^0.36.4",
-    "postgres": "^3.4.5"
+    "postgres": "^3.4.5",
+    "zod": "^3.23.8"
   },
   "devDependencies": {
     "@biomejs/biome": "^1.9.4",
